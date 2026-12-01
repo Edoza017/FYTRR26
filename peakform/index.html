@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111513">
-  <meta name="description" content="Plan your strength and cardio week, find today's workout, and track what you actually trained. Try PEAKFORM on TestFlight for iPhone and iPad.">
+  <meta name="theme-color" content="#0a1018">
+  <meta name="description" content="Plan your strength and cardio week, find today's workout, and track what you actually trained. Try Aridinal on TestFlight for iPhone and iPad.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="PEAKFORM | Know what to train today">
+  <meta property="og:title" content="Aridinal | Know what to train today">
   <meta property="og:description" content="Build your strength and cardio week. Start today's workout. Track the work you put in.">
   <meta property="og:url" content="https://edoza017.github.io/FYTRR26/peakform/">
   <meta property="og:image" content="https://edoza017.github.io/FYTRR26/peakform/site-assets/social.jpg">
@@ -17,15 +17,15 @@
   <link rel="apple-touch-icon" href="site-assets/icon.png">
   <link rel="stylesheet" href="site.css">
   <script src="site.js" defer></script>
-  <title>PEAKFORM | Know what to train today</title>
+  <title>Aridinal | Know what to train today</title>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap topbar">
-      <a class="wordmark" href="./" aria-label="PEAKFORM home">
+      <a class="wordmark" href="./" aria-label="Aridinal Performance Coach home">
         <span class="mark" aria-hidden="true"></span>
-        <span>PEAK<span class="brand-accent">FORM</span></span>
+        <span>ARIDINAL</span>
       </a>
       <nav aria-label="Main">
         <a href="#inside">Inside the app</a>
@@ -40,7 +40,7 @@
     <section class="hero" aria-labelledby="welcome">
       <img class="hero-image" src="site-assets/hero.webp" alt="" width="1200" height="800" fetchpriority="high">
       <div class="wrap hero-content">
-        <p class="eyebrow">PEAKFORM Performance Coach</p>
+        <p class="eyebrow">Aridinal Performance Coach</p>
         <h1 id="welcome">Know what to<br><em>train today.</em></h1>
         <p class="hero-copy">Plan strength and cardio in one week. Open the app, see what’s next, and log the work you put in.</p>
         <div class="hero-actions">
@@ -62,14 +62,14 @@
             <button type="button" role="tab" aria-selected="true" aria-controls="screen-today" id="tab-today">
               <span><strong>See what’s next</strong><small>Start your next session from Home.</small></span>
             </button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="screen-planner" id="tab-planner" tabindex="-1">
-              <span><strong>Plan your week</strong><small>Schedule lifting and cardio side by side.</small></span>
+            <button type="button" role="tab" aria-selected="false" aria-controls="screen-week" id="tab-week" tabindex="-1">
+              <span><strong>Plan your week</strong><small>Choose your goal, equipment, and training days.</small></span>
             </button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="screen-workout" id="tab-workout" tabindex="-1">
-              <span><strong>Log your workout</strong><small>Record sets and weights or run a cardio timer.</small></span>
+            <button type="button" role="tab" aria-selected="false" aria-controls="screen-nutrition" id="tab-nutrition" tabindex="-1">
+              <span><strong>Plan your nutrition</strong><small>Estimate daily calories and macros for your goal.</small></span>
             </button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="screen-track" id="tab-track" tabindex="-1">
-              <span><strong>Review your progress</strong><small>Find your strength and cardio sessions in Track.</small></span>
+            <button type="button" role="tab" aria-selected="false" aria-controls="screen-avatar" id="tab-avatar" tabindex="-1">
+              <span><strong>Build your gym avatar</strong><small>Customize your look and equipment.</small></span>
             </button>
           </div>
           <noscript>
@@ -84,20 +84,20 @@
 
         <div class="screen-stage">
           <figure id="screen-today" role="tabpanel" aria-labelledby="tab-today">
-            <img class="phone-screen" src="site-assets/today.webp" alt="PEAKFORM Home showing a scheduled Full Body A workout and the current week" width="650" height="1413" loading="lazy">
+            <img class="phone-screen" src="site-assets/aridinal-home.jpg" alt="Aridinal Home showing today’s strength workout, nutrition, and daily reminders" width="650" height="1413" loading="lazy">
             <figcaption>Home</figcaption>
           </figure>
-          <figure id="screen-planner" role="tabpanel" aria-labelledby="tab-planner" hidden>
-            <img class="phone-screen" src="site-assets/planner.webp" alt="Weekly Planner showing scheduled strength and cardio sessions" width="650" height="1413" loading="lazy">
-            <figcaption>Weekly Planner</figcaption>
+          <figure id="screen-week" role="tabpanel" aria-labelledby="tab-week" hidden>
+            <img class="phone-screen" src="site-assets/aridinal-week.jpg" alt="Aridinal Quick Start showing training goal, equipment, and a choice of workout days" width="650" height="1413" loading="lazy">
+            <figcaption>Quick Start</figcaption>
           </figure>
-          <figure id="screen-workout" role="tabpanel" aria-labelledby="tab-workout" hidden>
-            <img class="phone-screen" src="site-assets/workout.webp" alt="Workout logger showing an exercise and a recorded working set" width="650" height="1413" loading="lazy">
-            <figcaption>Workout logger</figcaption>
+          <figure id="screen-nutrition" role="tabpanel" aria-labelledby="tab-nutrition" hidden>
+            <img class="phone-screen" src="site-assets/aridinal-nutrition.jpg" alt="Aridinal nutrition setup showing profile inputs and nutrition preferences" width="650" height="1413" loading="lazy">
+            <figcaption>Plan Your Nutrition</figcaption>
           </figure>
-          <figure id="screen-track" role="tabpanel" aria-labelledby="tab-track" hidden>
-            <img class="phone-screen" src="site-assets/track.webp" alt="Track showing completed strength and cardio sessions in training history" width="650" height="1413" loading="lazy">
-            <figcaption>Track</figcaption>
+          <figure id="screen-avatar" role="tabpanel" aria-labelledby="tab-avatar" hidden>
+            <img class="phone-screen" src="site-assets/aridinal-avatar.jpg" alt="Aridinal avatar studio showing body, hair, and outfit options" width="650" height="1413" loading="lazy">
+            <figcaption>Avatar Studio</figcaption>
           </figure>
         </div>
       </div>
@@ -118,7 +118,7 @@
         <article>
           <div class="feature-symbol symbol-habits" aria-hidden="true"></div>
           <h3>Build habits around training.</h3>
-          <p>Track water, choose nutrition habits, and set recovery goals you can check off alongside your workouts.</p>
+          <p>Track water, set nutrition targets, and build recovery habits alongside your workouts. Find your completed sessions in Track.</p>
         </article>
       </div>
     </section>
@@ -128,16 +128,16 @@
         <div>
           <p class="eyebrow">FAQ</p>
           <h2 id="faq-title">Before you start.</h2>
-          <p class="section-copy">Need help with your plan, account, or training history? <a href="support.html">Visit PEAKFORM Support.</a></p>
+          <p class="section-copy">Need help with your plan, account, or training history? <a href="support.html">Visit Aridinal Support.</a></p>
         </div>
         <div class="answers">
           <details>
             <summary>How do I install the beta?</summary>
-            <p>Open the invite on your iPhone or iPad. If you need the TestFlight app, Apple will show you how to install it. Then accept the invite and install PEAKFORM.</p>
+            <p>Open the invite on your iPhone or iPad. If you need the TestFlight app, Apple will show you how to install it. Then accept the invite and install Aridinal.</p>
           </details>
           <details>
             <summary>Do I need an account?</summary>
-            <p>You can choose Continue without account after Quick Start. Your training plan and workouts are saved on the device.</p>
+            <p>After building your training week and planning or skipping nutrition, you can choose Continue without account. Your training plan and workouts are saved on the device.</p>
           </details>
           <details>
             <summary>Can I change the workout I’m scheduled to do?</summary>
@@ -145,7 +145,7 @@
           </details>
           <details>
             <summary>How do I send feedback?</summary>
-            <p>Open PEAKFORM in TestFlight and choose Send Beta Feedback. Include what you were trying to do and what happened, keeping personal information out of your report.</p>
+            <p>Open Aridinal in TestFlight and choose Send Beta Feedback. Include what you were trying to do and what happened, keeping personal information out of your report.</p>
           </details>
         </div>
       </div>
@@ -155,7 +155,7 @@
       <div class="wrap join-layout">
         <div>
           <h2 id="join-title">Start with one workout.</h2>
-          <p>Build a starter week and see how PEAKFORM fits your training.</p>
+          <p>Build a starter week and see how Aridinal fits your training.</p>
         </div>
         <a class="button button-dark" href="https://testflight.apple.com/join/Tm3gWxA2">Join the TestFlight beta</a>
       </div>
@@ -164,9 +164,9 @@
 
   <footer class="site-footer" id="support">
     <div class="wrap footer-layout">
-      <a class="wordmark" href="./" aria-label="PEAKFORM home">
+      <a class="wordmark" href="./" aria-label="Aridinal Performance Coach home">
         <span class="mark" aria-hidden="true"></span>
-        <span>PEAK<span class="brand-accent">FORM</span></span>
+        <span>ARIDINAL</span>
       </a>
       <nav aria-label="Footer">
         <a href="support.html">Support</a>
